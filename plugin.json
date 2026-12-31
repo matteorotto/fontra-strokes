@@ -1,0 +1,7 @@
+{
+  "name": "Tracce",
+  "description": "Spessore ai tracciati, come in Illustrator e Glyphs",
+  "version": "1.0.0",
+  "init": "strokes.js",
+  "function": "start"
+}
